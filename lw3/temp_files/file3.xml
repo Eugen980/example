@@ -1,0 +1,27 @@
+<data>
+    <record>
+        <Name>Alice</Name>
+        <Age>25</Age>
+        <City>New York</City>
+    </record>
+    <record>
+        <Name>Bob</Name>
+        <Age>30</Age>
+        <City>Los Angeles</City>
+    </record>
+    <record>
+        <Name>Charlie</Name>
+        <Age>22</Age>
+        <City>Chicago</City>
+    </record>
+    <record>
+        <Name>David</Name>
+        <Age>28</Age>
+        <City>Miami</City>
+    </record>
+    <record>
+        <Name>Eve</Name>
+        <Age>35</Age>
+        <City>San Francisco</City>
+    </record>
+</data>

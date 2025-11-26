@@ -1,6 +1,6 @@
 import sys
 from PyQt5.QtWidgets import QApplication, QWidget, QPushButton, QVBoxLayout, QFileDialog, QLabel, QMessageBox, QDesktopWidget
-from converter import FileConverter
+from conv import FileConverter
 
 class FileConverterApp(QWidget):
     def __init__(self):
